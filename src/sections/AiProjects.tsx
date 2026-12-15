@@ -15,7 +15,7 @@ export default function AiProjects() {
     <section className="section" id="ia" style={height} aria-labelledby="ia-h">
       <div className="wrap">
         <div className="section-head">
-          <h2 id="ia-h">Jarvis, JobInsight e Scriptorium: projetos com IA e vibe coding</h2>
+          <h2 id="ia-h">Jarvis, JobInsight e Scriptorium: projetos com IA</h2>
           <p>Três projetos em que usei IA para programar e treinar engenharia de prompt: dois em Python e um em JavaScript.</p>
         </div>
         <div className="grid">
