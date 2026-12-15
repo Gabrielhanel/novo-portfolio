@@ -13,8 +13,8 @@ import Education from "../sections/Education";
 
 export default function Home() {
   usePageMeta(
-    "Gabriel Hanel: QA Automation e apps mobile em React Native",
-    "Gabriel Hanel, QA na Spread: testes de Web e API com Selenium e Cypress, apps em React Native (Global Imports, Rodômetro, Holocron Archives), projetos com IA (Jarvis, JobInsight), o NɅCO e telas no Figma (Foco Cartuchos, Pão do Fred)."
+    "Gabriel Hanel: Automatizador de Testes e apps mobile em React Native",
+    "Gabriel Hanel, Automatizador de Testes na Spread: testes de Web e API com Selenium e Cypress, apps em React Native (Global Imports, Rodômetro, Holocron Archives), projetos com IA (Jarvis, JobInsight), o NɅCO e telas no Figma (Foco Cartuchos, Pão do Fred)."
   );
   useKit(["/assets/layout/layout.js"]);
 

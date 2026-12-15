@@ -11,9 +11,9 @@ export default function Footer({ home = false }: FooterProps) {
       <div className="wrap">
         <div className="closing__cta close--type">
           <div className="section-head">
-            <h2 id="close-h">Vagas de QA e de desenvolvimento mobile</h2>
+            <h2 id="close-h">Vagas de automação de testes e de desenvolvimento mobile</h2>
             <p className="t-small muted">
-              Procuro oportunidades em QA Automation e em desenvolvimento mobile. Respondo por e-mail e pelo{" "}
+              Procuro oportunidades como Automatizador de Testes e em desenvolvimento mobile. Respondo por e-mail e pelo{" "}
               <a className="link" href={site.linkedin}>LinkedIn</a>.
             </p>
           </div>
@@ -29,7 +29,7 @@ export default function Footer({ home = false }: FooterProps) {
                 <LogoMark inverse />
                 Gabriel Hanel
               </a>
-              <p className="footer__lede">QA Automation na Spread e desenvolvedor de apps em React Native.</p>
+              <p className="footer__lede">Automatizador de Testes na Spread e desenvolvedor de apps em React Native.</p>
             </div>
             <div className="span-2 footer__col">
               <h3>Projetos</h3>

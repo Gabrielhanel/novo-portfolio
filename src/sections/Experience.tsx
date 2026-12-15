@@ -1,7 +1,6 @@
 const items = [
   { name: "Testes de interface", text: "Selenium, Cucumber e JUnit em Java; Cypress em JavaScript." },
   { name: "Testes de API", text: "Validação de respostas com RestAssured e coleções no Postman." },
-  { name: "Cenários em BDD", text: "Casos escritos em Gherkin antes da automação." },
   { name: "Gestão de bugs", text: "Registro, acompanhamento e documentação no ALM Octane." },
   { name: "Estudando agora", text: "React Native com TypeScript, Kotlin, Clean Code e arquitetura de software." },
 ];
@@ -13,9 +12,9 @@ export default function Experience() {
         <div className="span-5 stack-6">
           <div className="section-head">
             <h2 id="exp-h">
-              QA Automation na Spread. <span className="muted">Remoto, desde janeiro de 2026.</span>
+              Automatizador de Testes na Spread. <span className="muted">Remoto, desde janeiro de 2026.</span>
             </h2>
-            <p>Automação de testes de Web e de API, do cenário escrito em Gherkin até o bug registrado.</p>
+            <p>Automação de testes de Web e de API, até o bug registrado e documentado.</p>
           </div>
         </div>
         <div className="span-6 start-7">

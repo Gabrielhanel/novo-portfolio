@@ -4,7 +4,7 @@ import App from './App';
 test('mostra o título da página inicial', () => {
   render(<App />);
   expect(
-    screen.getByRole('heading', { level: 1, name: /QA Automation e apps mobile em React Native/i })
+    screen.getByRole('heading', { level: 1, name: /Automatizador de Testes e apps mobile em React Native/i })
   ).toBeInTheDocument();
 });
 
