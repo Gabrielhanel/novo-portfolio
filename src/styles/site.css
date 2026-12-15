@@ -68,3 +68,48 @@ main > .post { padding: calc(var(--nav, 72px) + var(--s-9)) 0 var(--s-10); }
 .certs-rows { margin-top: var(--s-8); max-width: 860px; }
 /* no celular, um certificado por linha: em duas colunas a imagem e o título ficavam pequenos demais */
 @media (max-width: 639px) { .grid.certs > .tile.span-4 { grid-column: 1 / -1; } }
+
+/* ---- hero: o teste rodando (components/TestRunner.tsx) ---- */
+.runner-stage { align-items: center; }
+.runner { width: min(100%, 460px); border-radius: 14px; overflow: clip; background: #0f1a22; color: #c9d3db; box-shadow: 0 24px 48px -20px rgb(20 33 43 / .55); font: 13.5px/1.55 ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; text-align: left; }
+.runner__bar { display: flex; align-items: center; gap: 12px; padding: 10px 14px; background: #16242f; border-bottom: 1px solid #22323e; }
+.runner__dots { display: flex; gap: 6px; }
+.runner__dots i { width: 10px; height: 10px; border-radius: 50%; background: #2d3e4b; }
+.runner__file { color: #8fa3b3; flex: 1; }
+.runner__badge { font-size: 12px; padding: 2px 10px; border-radius: 999px; background: #22323e; color: #c9d3db; transition: background .3s, color .3s; }
+.runner__badge--pass { background: #17392a; color: #6fdc9b; }
+.runner__badge--fail { background: #45201f; color: #ff8a80; }
+.runner__body { padding: 16px 18px 18px; display: grid; gap: 10px; min-height: 300px; align-content: start; }
+.runner__cmd { color: #8fa3b3; margin: 0; overflow-wrap: anywhere; }
+.runner__prompt { color: #7fa6c0; }
+.runner__retry { color: #e7c46b; }
+.runner__suite { color: #f4f5f7; font-weight: 600; margin: 4px 0 0; }
+.runner__steps { list-style: none; margin: 0; padding: 0 0 0 4px; display: grid; gap: 6px; }
+.runner__step { display: grid; grid-template-columns: 18px 1fr auto; gap: 8px; align-items: baseline; color: #5f7282; transition: color .25s; }
+.runner__step.is-run, .runner__step.is-pass { color: #c9d3db; }
+.runner__step.is-fail { color: #ff8a80; }
+.runner__icon { font-weight: 700; text-align: center; }
+.runner__step.is-pass .runner__icon { color: #6fdc9b; }
+.runner__step.is-run .runner__icon::before { content: ""; display: inline-block; width: 10px; height: 10px; border: 2px solid #7fa6c0; border-right-color: transparent; border-radius: 50%; animation: runner-spin .7s linear infinite; }
+.runner__ms { color: #5f7282; font-size: 12px; }
+.runner__error { margin: 0; padding: 8px 10px; border-left: 2px solid #ff8a80; background: #2a1718; color: #ffb4ab; font-size: 12.5px; overflow-wrap: anywhere; }
+.runner__fix { margin: 0; color: #e7c46b; }
+.runner__summary { margin: 4px 0 0; min-height: 1.55em; opacity: 0; transition: opacity .3s; }
+.runner__summary.is-shown { opacity: 1; }
+.runner__summary .is-pass { color: #6fdc9b; }
+.runner__summary .is-fail { color: #ff8a80; margin-left: 10px; }
+.runner__time { color: #5f7282; }
+@keyframes runner-spin { to { transform: rotate(360deg); } }
+@media (max-width: 1023px) {
+  /* abaixo de 1024 a caixa do hero tem altura fixa; o painel define a própria altura */
+  .hero--split .hero__media--runner { height: auto; flex: 0 0 auto; aspect-ratio: auto; overflow: visible; }
+  .hero__media--runner .runner-stage { height: auto; padding-block: var(--s-8); }
+}
+@media (max-width: 639px) {
+  .hero__media--runner { background: none; }
+  .hero__media--runner .runner-stage { padding: 0; background: none; }
+  .runner { font-size: 12px; }
+  .runner__body { min-height: 270px; padding: 14px; }
+  .runner__ms { display: none; }
+}
+

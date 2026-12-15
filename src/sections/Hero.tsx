@@ -1,5 +1,6 @@
 import { site } from "../data/site";
 import { Arrow } from "../components/Icons";
+import TestRunner from "../components/TestRunner";
 
 export default function Hero() {
   return (
@@ -20,26 +21,9 @@ export default function Hero() {
               <a className="btn btn--secondary" href="#projetos">Ver os projetos</a>
             </div>
           </div>
-          <div className="hero__media span-6 start-7">
-            <div className="phones">
-              <img
-                src="/img/phone-rodo.webp"
-                srcSet="/img/phone-rodo-236.webp 236w, /img/phone-rodo.webp 472w"
-                sizes="(max-width: 639px) 136px, 236px"
-                alt="Tela do Rodômetro com os campos de quilometragem e de litros"
-                width="472"
-                height="996"
-                fetchPriority="high"
-              />
-              <img
-                src="/img/phone-gi.webp"
-                srcSet="/img/phone-gi-236.webp 236w, /img/phone-gi.webp 472w"
-                sizes="(max-width: 639px) 136px, 236px"
-                alt="Tela de abertura do Global Imports com o logo da loja"
-                width="472"
-                height="996"
-                fetchPriority="high"
-              />
+          <div className="hero__media hero__media--runner span-6 start-7">
+            <div className="phones runner-stage">
+              <TestRunner />
             </div>
           </div>
         </div>
