@@ -10,7 +10,7 @@ export default function Hero() {
           <div className="hero__text span-5">
             <h1 id="hero-h">Automatizador de Testes e apps mobile em React Native</h1>
             <p className="hero__lead">
-              Sou Gabriel Hanel, no 6º semestre de Ciência da Computação. Automatizo testes de Web e API com Java,
+              Sou Gabriel Hanel, no 7º semestre de Ciência da Computação. Automatizo testes de Web e API com Java,
               Selenium e Cypress e construo apps com React Native e Expo.
             </p>
             <div className="btn-row">

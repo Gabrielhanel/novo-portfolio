@@ -1,6 +1,7 @@
 import { certificates } from "../data/certificates";
 
 const courses = [
+  { name: "Inteligência Artificial e Big Data", value: "ATITUS, 400 h" },
   { name: "Soluções Full Stack", value: "ATITUS, 400 h" },
   { name: "Aplicações Júnior", value: "ATITUS, 400 h" },
   { name: "Engenharia de Software", value: "ATITUS, 400 h" },
@@ -18,7 +19,7 @@ export default function Education() {
           <div className="section-head">
             <h2 id="form-h">
               Ciência da Computação na ATITUS.{" "}
-              <span className="muted">6º semestre, conclusão em dezembro de 2027.</span>
+              <span className="muted">7º semestre, conclusão em dezembro de 2027.</span>
             </h2>
           </div>
           <ul className="rows rows--spec">
