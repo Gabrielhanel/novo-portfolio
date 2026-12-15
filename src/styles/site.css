@@ -21,7 +21,8 @@
 #naco .frame { --ratio: 100%; }
 #blog .frame { --ratio: 56.25%; }
 #ia .tile { --tile-ratio: 16 / 9; }
-@media (min-width: 1024px) { #ia .tile { --tile-ratio: 2 / 1; } }
+@media (min-width: 1024px) { #ia .tile.span-6 { --tile-ratio: 2 / 1; } }
+@media (max-width: 639px) { #ia .grid > .tile.span-4 { grid-column: 1 / -1; } }
 
 /* Zoom: a partir de 1280px o kit fixa cada seção na altura da tela. Com zoom (125%, 150%) a tela
    fica baixa e o conteúdo passava por cima da seção seguinte; aqui a seção cresce quando precisa. */

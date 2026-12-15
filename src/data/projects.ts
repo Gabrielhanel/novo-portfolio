@@ -107,6 +107,22 @@ export const aiProjects: AiProject[] = [
     href: "https://github.com/Gabrielhanel/job-insight-chat",
     linkLabel: "Código no GitHub",
   },
+  {
+    title: "Scriptorium: plataforma de estudo Full Stack",
+    language: "JavaScript",
+    description:
+      "82 cursos com aulas, exercícios corrigidos sem IA, laboratório de código no navegador e revisão espaçada, tudo rodando local.",
+    image: {
+      src: "/img/scriptorium-1280.webp",
+      width: 1280,
+      height: 720,
+      small: "/img/scriptorium-640.webp",
+      smallWidth: 640,
+      alt: "Tela inicial do Scriptorium com o progresso de estudo e os próximos conteúdos recomendados",
+    },
+    href: "https://github.com/Gabrielhanel/scriptorium",
+    linkLabel: "Código no GitHub",
+  },
 ];
 
 export type Design = { title: string; image: string; alt: string; figma: string };
