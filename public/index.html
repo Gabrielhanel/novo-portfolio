@@ -1,65 +1,64 @@
 <!doctype html>
-<html lang="en">
+<html lang="pt-BR" data-type="service" data-radius="soft" data-buttons="tonal" data-motion>
   <head>
     <meta charset="utf-8" />
-    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#000000" />
-    <title>
-      Gabriel Hanel | QA Automation & Desenvolvedor Mobile (React Native)
-    </title>
-
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Gabriel Hanel: QA Automation e apps mobile em React Native</title>
     <meta
       name="description"
-      content="Portfólio de Gabriel Hanel, QA Automation com experiência em Selenium e Java, em transição para desenvolvimento mobile com React Native. Confira projetos e experiência."
+      content="Gabriel Hanel, QA na Spread: testes de Web e API com Selenium e Cypress, apps em React Native (Global Imports, Rodômetro, Holocron Archives), projetos com IA (Jarvis, JobInsight), o NɅCO e telas no Figma (Foco Cartuchos, Pão do Fred)."
     />
-
     <meta name="google-site-verification" content="n38YOkqn8jCfO7HcsV5-EFkKkkJH91zqKwQcORtnLlc" />
-
-    <meta
-      name="keywords"
-      content="Gabriel Hanel, QA Automation, Automação de Testes, Selenium, Java, React Native, Desenvolvedor Mobile, Portfólio"
-    />
-
     <meta name="author" content="Gabriel Hanel" />
     <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://gabrielhanel.vercel.app/" />
 
-    <!-- Open Graph (compartilhamento em redes sociais) -->
-    <meta
-      property="og:title"
-      content="Gabriel Hanel | QA Automation & Desenvolvedor Mobile"
-    />
-    <meta
-      property="og:description"
-      content="Portfólio com projetos em React Native e experiência em automação de testes (Selenium, Java)."
-    />
+    <link rel="icon" href="%PUBLIC_URL%/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" sizes="any" />
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+    <meta name="theme-color" content="#f4f5f7" />
+
+    <!-- Compartilhamento em redes sociais -->
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://gabrielhanel.vercel.app/" />
-    <meta property="og:image" content="URL_DE_UMA_IMAGEM_SUA_OU_DO_SITE" />
-
-    <!-- Twitter Card -->
+    <meta property="og:title" content="Gabriel Hanel: QA Automation e apps mobile em React Native" />
+    <meta property="og:description" content="Testes automatizados de Web e API na Spread e apps mobile com React Native e Expo." />
+    <meta property="og:image" content="https://gabrielhanel.vercel.app/share.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta
-      name="twitter:title"
-      content="Gabriel Hanel | QA Automation & Desenvolvedor Mobile"
-    />
-    <meta
-      name="twitter:description"
-      content="Portfólio com projetos em React Native e automação de testes."
-    />
+
+    <!-- Fontes: Source Serif 4 nos títulos, Libre Franklin no texto -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400..700&family=Libre+Franklin:wght@400..600&display=swap" rel="stylesheet" />
+
+    <!-- Kit visual (public/assets, licença MIT em public/assets/LICENSE). Os scripts entram pelo src/components/useKit.ts. -->
+    <link rel="stylesheet" href="%PUBLIC_URL%/assets/system.css" />
+    <link rel="stylesheet" href="%PUBLIC_URL%/assets/ui/cards.css" />
+    <link rel="stylesheet" href="%PUBLIC_URL%/assets/motion/motion.css" />
+    <link rel="stylesheet" href="%PUBLIC_URL%/assets/layout/layout.css" />
+    <link rel="stylesheet" href="%PUBLIC_URL%/assets/icons/icon.css" />
+
+    <!-- Cores e fontes do site -->
+    <style>
+      :root {
+        --p-bg: #f4f5f7; --p-surface: #e7e9ec; --p-ink: #14212b; --p-muted: #5a636c;
+        --p-accent: #355b73; --p-accent-ink: #f4f5f7; --p-action: #355b73; --p-action-ink: #f4f5f7;
+        --p-inv-bg: #14212b; --p-inv-surface: #212d37; --p-inv-ink: #f4f5f7; --p-inv-muted: #969da3;
+        --p-inv-accent: #f4f5f7; --p-inv-accent-ink: #14212b; --p-inv-action: #f4f5f7; --p-inv-action-ink: #14212b;
+        --font-display: "Source Serif 4", Georgia, serif;
+        --font-text: "Libre Franklin", system-ui, sans-serif;
+        --display-weight: 400;
+        --display-tracking: -0.02em;
+        --display-tracking-xl: -0.026em;
+      }
+    </style>
+    <!-- entrada do hero e rede de segurança das animações -->
+    <script>document.documentElement.classList.add('m-enter');setTimeout(function(){document.documentElement.classList.add('m-enter-done')},700)</script>
+    <script>document.documentElement.classList.add('mo-js');setTimeout(function(){document.documentElement.classList.add('mo-safe')},2500)</script>
   </head>
   <body>
-    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <noscript>Ative o JavaScript para ver o portfólio.</noscript>
     <div id="root"></div>
-    <!--
-      This HTML file is a template.
-      If you open it directly in the browser, you will see an empty page.
-
-      You can add webfonts, meta tags, or analytics to this file.
-      The build step will place the bundled scripts into the <body> tag.
-
-      To begin the development, run `npm start` or `yarn start`.
-      To create a production bundle, use `npm run build` or `yarn build`.
-    -->
   </body>
 </html>

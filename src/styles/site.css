@@ -1,0 +1,70 @@
+/*
+  CSS do site. A base (grade, tipografia, botões, menu, cartões, rodapé, animações) vem do kit
+  em public/assets, carregado no public/index.html. Aqui ficam só os ajustes deste site.
+*/
+
+/* ---- logo ---- */
+.nav__logo .logo-mark { width: 28px; height: 28px; flex: none; }
+@media (max-width: 360px) { .nav__bar .nav__logo .logo-mark { display: none; } }
+
+/* ---- página inicial ---- */
+.phones { display: flex; justify-content: center; align-items: center; gap: var(--s-6); height: 100%; background: var(--p-surface); border-radius: var(--r-lg); padding: var(--s-6); }
+.phones > img { width: 236px; height: auto; max-height: 100%; object-fit: contain; }
+
+.shot { display: flex; justify-content: center; background: var(--p-surface); border-radius: var(--r-lg); padding: var(--s-6); }
+.shot img { width: 210px; height: auto; border-radius: 18px; }
+.step-links { display: flex; gap: var(--s-5); margin-top: var(--s-2); }
+
+#formacao .frame { --ratio: 70.4%; }
+#formacao .frame img { width: 100%; height: 100%; object-fit: contain; background: var(--p-surface); }
+.certs-link { margin-top: var(--s-5); display: inline-block; }
+#naco .frame { --ratio: 100%; }
+#blog .frame { --ratio: 56.25%; }
+#ia .tile { --tile-ratio: 16 / 9; }
+@media (min-width: 1024px) { #ia .tile { --tile-ratio: 2 / 1; } }
+
+/* Zoom: a partir de 1280px o kit fixa cada seção na altura da tela. Com zoom (125%, 150%) a tela
+   fica baixa e o conteúdo passava por cima da seção seguinte; aqui a seção cresce quando precisa. */
+@media (min-width: 1280px) {
+  main > :is(section, .section):not(.hero, [data-moment]), footer.closing { height: auto; min-height: calc(var(--h, 1) * 100vh); min-height: calc(var(--h, 1) * 100svh); display: flex; flex-direction: column; }
+  main > :is(section, .section):not(.hero, [data-moment]) > .wrap, footer.closing > .wrap { flex: 1 0 auto; height: auto; }
+}
+/* o hero cresce do mesmo jeito em qualquer largura */
+main > .hero { height: auto; min-height: 100vh; min-height: 100svh; }
+
+@media (max-width: 1023px) {
+  .shot { padding-block: var(--s-9); }
+  .shot img { width: min(305px, 100%); }
+  [data-moment="pinned-chapters"]:not(.is-live) .mo-pc__visual > img { max-height: 15svh; }
+  #formacao .frame { --ratio: 54%; }
+  #naco .frame { --ratio: 62%; }
+}
+@media (max-width: 639px) {
+  .step-links { flex-direction: column; align-items: flex-start; gap: var(--s-3); }
+  .phones > img { width: 136px; }
+  .phones { padding: var(--s-4); gap: var(--s-4); }
+  .shot { padding-block: var(--s-6); }
+  .shot img { width: 270px; }
+  [data-moment="pinned-chapters"]:not(.is-live) .mo-pc__visual > img { max-height: 46svh; }
+}
+
+/* ---- páginas de leitura (certificados e blog): um texto corrido, fora do ritmo de telas ---- */
+main > .post { padding: calc(var(--nav, 72px) + var(--s-9)) 0 var(--s-10); }
+.post__head { display: grid; gap: var(--s-5); max-width: 860px; }
+.post__head h1 { font-size: clamp(36px, 4.4vw, 60px); }
+.post__meta { color: var(--muted); font-size: var(--t-small); }
+.post__cover { margin: var(--s-8) 0; border-radius: var(--r-lg); overflow: clip; background: var(--surface); }
+.post__cover img { width: 100%; height: auto; display: block; }
+.post__body { max-width: 68ch; display: grid; gap: var(--s-5); font-size: 18px; line-height: 1.7; }
+.post__section { display: grid; gap: var(--s-5); }
+.post__body h2 { font-size: 30px; margin-top: var(--s-6); }
+.post__foot { max-width: 68ch; margin-top: var(--s-8); padding-top: var(--s-6); border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: var(--s-5); }
+.post-list { max-width: 860px; }
+.post-list .rows__name { font-size: var(--t-lead); }
+
+.certs { margin-top: var(--s-8); row-gap: var(--s-8); }
+.certs .tile__media > img { object-fit: contain; background: var(--surface); }
+.certs .tile__head > h2 { font: 500 var(--t-card)/1.3 var(--font-text); letter-spacing: -0.01em; }
+.certs-rows { margin-top: var(--s-8); max-width: 860px; }
+/* no celular, um certificado por linha: em duas colunas a imagem e o título ficavam pequenos demais */
+@media (max-width: 639px) { .grid.certs > .tile.span-4 { grid-column: 1 / -1; } }
