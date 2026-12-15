@@ -41,7 +41,7 @@ export const mobileApps: MobileApp[] = [
       small: "/img/app-rodo-600.webp",
       alt: "Tela do Rodômetro com os campos de quilometragem e de litros e o botão de calcular",
     },
-    github: "https://github.com/Gabrielhanel/rodometro",
+    github: "https://github.com/Gabrielhanel/rodometro-ts",
     figma: "https://www.figma.com/design/3J8loBnPh568e6xnVIn8zI/Rodometro?node-id=0-1",
   },
   {
