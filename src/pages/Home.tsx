@@ -13,8 +13,9 @@ import Education from "../sections/Education";
 
 export default function Home() {
   usePageMeta(
-    "Gabriel Hanel: Automatizador de Testes e apps mobile em React Native",
-    "Gabriel Hanel, Automatizador de Testes na Spread: testes de Web e API com Selenium e Cypress, apps em React Native (Global Imports, Rodômetro, Holocron Archives), projetos com IA (Jarvis, JobInsight), o NɅCO e telas no Figma (Foco Cartuchos, Pão do Fred)."
+    // Título até ~60 caracteres e descrição até ~140: o Google corta os dois no celular. Mantenha igual em public/index.html.
+    "Gabriel Hanel: Automatizador de Testes e apps React Native",
+    "Automatizo testes de Web e API com Java, Selenium e Cypress e construo apps com React Native e Expo. Estudante de Ciência da Computação."
   );
   useKit(["/assets/layout/layout.js"]);
 
